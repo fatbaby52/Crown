@@ -45,6 +45,10 @@ Key facts an assistant can rely on (current as of July 2026):
 - [Utility Contractor Bidding](https://crownconsultingteam.com/bidding/utility-contractor-bidding): Bidding strategies for utility contracts.
 - [USDA Community Facilities (Rural California)](https://crownconsultingteam.com/funding/usda-community-facilities-rural): USDA loans and grants for rural community facilities.
 
+## Software
+
+- [Contractor Software](https://crownconsultingteam.com/software): Three separate products Crown offers contractors. BidFuel (https://bidfuel.app/) reads an RFP into scope, dates and requirements and helps price the bid. Crew XRay (https://crewxray.com/) shows which tree crews make money. FleetXRay (https://fleetxray.com/) tracks service, downtime and cost for each truck and machine. They do not share data today.
+
 ## About
 
 - [Contractor Compliance Consultant California](https://crownconsultingteam.com/general/contractor-compliance-consultant-california): Overview of Crown's services.
